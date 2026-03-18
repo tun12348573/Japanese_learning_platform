@@ -1,4 +1,11 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+    images:{
+        domains: ["firebasestorage.googleapis.com",
+            "projects-2025-71366.firebasestorage.app",
+        ],
+        
+    }
+};
 
 export default nextConfig;
